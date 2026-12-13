@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "959476302722",
+    "project_id": "abq-rest",
+    "storage_bucket": "abq-rest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:959476302722:android:96d591c0e73d89f9bd059b",
+        "android_client_info": {
+          "package_name": "com.roses"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "959476302722-20ajhvd1ihee3vc9p10qu83k9mua4ad1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6CRu5-Fn2M6axL2sg-JIMwwRC3opiJEA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "959476302722-20ajhvd1ihee3vc9p10qu83k9mua4ad1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
